@@ -85,3 +85,10 @@ Example mod description.
 # stop your mod loading on the server for example.
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"
+
+[[dependencies.${mod_id}]]
+modId="thaumaturge"
+type="required"
+versionRange="[1.2.1]"
+ordering="AFTER"
+side="BOTH"

@@ -132,6 +132,16 @@ dependencies {
     // For more info:
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
+
+    implementation files(
+            "libs/thaumaturge-26.1.2-NeoForge-1.2.1.jar"
+    )
+
+    // Loaded during development, not required by our code
+    localRuntime fileTree(
+            dir: "libs/test",
+            include: ["*.jar"]
+    )
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
